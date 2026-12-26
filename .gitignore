@@ -1,0 +1,12 @@
+# Build outputs
+/media-check
+/dist/
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
